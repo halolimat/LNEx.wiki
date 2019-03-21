@@ -1,5 +1,7 @@
 LNEx can also be used as a service through its RESTful API.
 
+## Python Utility
+
 Following is an example code you can use to query the API and tag your texts to find locations in them.
 ```python
 
@@ -49,6 +51,8 @@ https://link.hussein.space/LNExAPIwhl
 ## API Key:
 Make sure you have a valid API key, which you can request from [here](https://goo.gl/forms/xw2vm8kpR3MSKJa23).
 
+## Bash Utility
+You can also use LNEx in bash scripts using the following commands:
 ```
 curl -g -XGET "http://130.108.86.152/apiv1/LNEx/initZone?bb=[-84.7111,39.3913,-83.5856,40.1377]&zone=dayton&user=test&key=APIKEY"
 ```
@@ -67,6 +71,7 @@ Where, lnexBulkTest.json is:
 }
 ```
 
+To finally get your results, you should plug in the result token in the following command:
 ```
 curl -g -XGET "http://130.108.86.152/apiv1/LNEx/results?user=test&key=APIKEY&token=USERESULTTOKENHERE"
 ```
